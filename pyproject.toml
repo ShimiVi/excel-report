@@ -7,7 +7,9 @@ authors = [
     { name = "ShimiVi", email = "shimshonvi123@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "openpyxl>=3.1.5",
+]
 
 [project.scripts]
 excel-report = "excel_report:main"
