@@ -19,5 +19,3 @@ def validate_row(row):
     if price is None:
         problems.append("missing price")
     return problems
-
-

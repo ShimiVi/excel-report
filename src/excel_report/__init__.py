@@ -18,4 +18,3 @@ def main() -> None:
     print(f"Total rows: {total}")
     print(f"Valid rows: {valid}")
     print(f"Invalid rows: {invalid}")
-
