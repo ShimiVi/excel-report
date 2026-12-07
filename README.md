@@ -13,7 +13,13 @@ uv sync
 ## Usage
 
 ```bash
-uv run excel-report
+uv run excel-report <path-to-excel-file>
+```
+
+Example:
+
+```bash
+uv run excel-report data/sales_sample.xlsx
 ```
 
 ## Example output
