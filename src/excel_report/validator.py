@@ -4,7 +4,7 @@ def validate_row(row):
     date, product, quantity, price, _store = row
     # 2. check date
     if date is None:
-        problems.append("missing date")
+        problems.append("date missing")
     # 3. check product
     if product is None:
         problems.append("missing product")
