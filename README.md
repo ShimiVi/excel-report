@@ -1,5 +1,7 @@
 # excel-report
 
+[![excel-report](https://github.com/ShimiVi/excel-report/actions/workflows/ci.yml/badge.svg)](https://github.com/ShimiVi/excel-report/actions/workflows/ci.yml)
+
 A small tool that reads an Excel file, checks sales rows, and prints a report of invalid rows.
 
 ## Install
